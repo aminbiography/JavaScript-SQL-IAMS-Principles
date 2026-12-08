@@ -1,7 +1,10 @@
-**Live URL:**  https://aminbiography.github.io/JavaScript-SQL-IAMS-Principles/
-    
----                                       
-             
+<p align="center">
+  <img src="https://img.shields.io/badge/aminbiography%20%7C%20Repository-35-skyblue?style=for-the-badge&labelColor=green" alt="aminbiography | Repository No. 35">
+  <img src="https://img.shields.io/static/v1?label=Project&amp;message=JavaScript%20%26%20SQL%20for%20IAM&amp;color=purple&amp;style=for-the-badge&amp;labelColor=green" alt="Project - JavaScript & SQL for IAM">
+</p>
+
+---
+
 # JS + SQL for IAMS              
 
 This repository documents **essential JavaScript and SQL skills** used in **Identity and Access Management Systems (IAMS)**, including automation, integrations, access governance, auditing, and reporting.
